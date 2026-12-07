@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu · Terra STL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:0.75}
+@keyframes oakHeadG{from{background-color:rgba(42,29,23,0)}to{background-color:#2a1d17}}
+@keyframes oakHeadB{from{background-color:rgba(108,31,14,0)}to{background-color:#6c1f0e}}
+@supports (animation-timeline: scroll()){
+.px-head{animation:oakHeadG linear both;animation-timeline:scroll();animation-range:0 300px}
+.px-head.b{animation-name:oakHeadB}
+}
+@media (prefers-reduced-motion:reduce){.px-head{animation:none !important}}
+</style>
+<style>
+.nav-burger{display:none;width:22px;height:14px;box-sizing:border-box;border-top:1.5px solid #f3ece4;border-bottom:1.5px solid #f3ece4;position:relative}
+.nav-burger::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1.5px solid #f3ece4;transform:translateY(-50%)}
+@media (max-width:600px){
+header nav{display:grid !important;grid-template-columns:1fr auto 1fr;padding:0 20px !important}
+.nav-links{display:none !important}.nav-burger{display:block}
+.nav-logo{white-space:nowrap;font-size:15px !important;letter-spacing:0.2em !important}
+.nav-cta{justify-self:end;padding:9px 14px !important;font-size:12px !important}
+}
+</style>
+</head>
+<body>
+<div style="background: #f3ece4; color: #2a1d17; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+
+<div style="background: #f3ece4; color: #2a1d17; font-size: 13px; text-align: center; padding: 10px 24px; border-bottom: 1px solid #d6c1ae">
+Now taking reservations for Christmas Day · <a href="#reserve" style="color: #903d17; font-weight: 600">Book a table →</a>
+</div>
+
+<header class="px-head g" style="position: sticky; top: 0; z-index: 10; height: 76px; margin-bottom: -76px; background-color: #2a1d17; color: #f3ece4">
+<nav style="max-width: 1280px; height: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span class="nav-burger" aria-hidden="true"></span>
+<div class="nav-links" style="display: flex; gap: 28px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase">
+<a href="menu.html" style="color: #f3ece4; text-underline-offset: 6px">Menu</a>
+<a href="index.html#story" style="color: #f3ece4; text-decoration: none">About</a>
+</div>
+<a class="nav-logo" href="index.html" style="color: #f3ece4; text-decoration: none; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-size: 17px; font-weight: 400; letter-spacing: 0.24em">TERRA STL</a>
+<a class="nav-cta" href="#reserve" style="color: #f3ece4; text-decoration: none; border: 1px solid #f3ece4; padding: 11px 20px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase">Reserve</a>
+</nav>
+</header>
+
+<section style="position: relative; min-height: 560px; background: #2a1d17; color: #ffffff; display: flex; overflow: hidden">
+<img src="images/artichoke.jpg" alt="Close crop of roasted artichoke halves, charred lemon and herbs on the left side of a white plate" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; display: block">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(20, 14, 11, 0.6)"></div>
+<div style="position: relative; flex: 1; box-sizing: border-box; padding: 140px 40px 80px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center">
+<h1 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: clamp(72px, 8.5vw, 124px); line-height: 0.9; letter-spacing: -0.02em">Menu</h1>
+<p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.6; color: #f3ece4">Seasonal and built for sharing. The menu changes as Missouri farms do, so expect a few new dishes every week.</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #e8c9b4">Dinner Tue – Sun · Brunch Sat &amp; Sun</p>
+</div>
+</section>
+
+<nav aria-label="Menu sections" style="background: #ebe2d7; border-bottom: 1px solid #d6c1ae">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 44px">
+
+<a href="#start" style="text-decoration: none; padding: 22px 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2a1d17">To start</a>
+
+<a href="#mains" style="text-decoration: none; padding: 22px 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2a1d17">Mains</a>
+
+<a href="#sides" style="text-decoration: none; padding: 22px 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2a1d17">Sides</a>
+
+<a href="#dessert" style="text-decoration: none; padding: 22px 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2a1d17">Dessert</a>
+
+<a href="#brunch" style="text-decoration: none; padding: 22px 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2a1d17">Weekend brunch</a>
+
+</div>
+</nav>
+
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 40px 56px; display: flex; flex-direction: column">
+
+<section id="start" style="padding: 56px 0; display: flex; flex-direction: column; gap: 36px; border-bottom: 1px solid #ddd0c2">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<h2 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.2; letter-spacing: 0.22em; text-transform: uppercase; color: #903d17">To start</h2>
+<span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #903d17"></span>
+<p style="margin: 0; font-size: 14px; color: #6b5d52">Small plates for the table</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px 56px">
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Warm rye bread</span>
+<span style="font-size: 15px">$8</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Cultured butter, sorghum, flaky salt</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Toasted ravioli</span>
+<span style="font-size: 15px">$14</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Braised short rib, Provel fonduta, tomato jam</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Roasted beets</span>
+<span style="font-size: 15px">$13</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Whipped goat cheese, black walnut, pickled shallot</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Smoked trout dip</span>
+<span style="font-size: 15px">$13</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Horseradish, dill, rye crisps</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Hearth carrots</span>
+<span style="font-size: 15px">$12</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Carrot-top salsa verde, hazelnut, honey</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Steak tartare</span>
+<span style="font-size: 15px">$17</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Mustard seed, egg yolk, house potato chips</span>
+</div>
+
+</div>
+</section>
+
+<section id="mains" style="padding: 56px 0; display: flex; flex-direction: column; gap: 36px; border-bottom: 1px solid #ddd0c2">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<h2 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.2; letter-spacing: 0.22em; text-transform: uppercase; color: #903d17">Mains</h2>
+<span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #903d17"></span>
+<p style="margin: 0; font-size: 14px; color: #6b5d52">From the hearth and the stove</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px 56px">
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Half chicken</span>
+<span style="font-size: 15px">$29</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Hearth-roasted, schmaltz potatoes, salsa verde</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Pork chop</span>
+<span style="font-size: 15px">$34</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Bourbon apples, braised mustard greens</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Walleye</span>
+<span style="font-size: 15px">$31</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Brown butter, capers, celery root purée</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Ricotta gnocchi</span>
+<span style="font-size: 15px">$26</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Wild mushrooms, sage, aged parmesan</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Hanger steak</span>
+<span style="font-size: 15px">$38</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Charred onion, bone marrow butter, frites</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Smoked duck breast</span>
+<span style="font-size: 15px">$36</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Sweet potato, sour cherry jus</span>
+</div>
+
+</div>
+</section>
+
+<section id="sides" style="padding: 56px 0; display: flex; flex-direction: column; gap: 36px; border-bottom: 1px solid #ddd0c2">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<h2 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.2; letter-spacing: 0.22em; text-transform: uppercase; color: #903d17">Sides</h2>
+<span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #903d17"></span>
+<p style="margin: 0; font-size: 14px; color: #6b5d52">For the middle of the table</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px 56px">
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Crispy potatoes</span>
+<span style="font-size: 15px">$9</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Garlic aioli, chives</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Charred broccolini</span>
+<span style="font-size: 15px">$10</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Chili, lemon, breadcrumbs</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Creamed corn</span>
+<span style="font-size: 15px">$9</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Brown butter, chive</span>
+</div>
+
+</div>
+</section>
+
+<section id="dessert" style="padding: 56px 0; display: flex; flex-direction: column; gap: 36px; border-bottom: 1px solid #ddd0c2">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<h2 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.2; letter-spacing: 0.22em; text-transform: uppercase; color: #903d17">Dessert</h2>
+<span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #903d17"></span>
+<p style="margin: 0; font-size: 14px; color: #6b5d52">Made in house</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px 56px">
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Gooey butter cake</span>
+<span style="font-size: 15px">$10</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Seasonal fruit, crème fraîche</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Chocolate pot de crème</span>
+<span style="font-size: 15px">$11</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Sea salt, olive oil</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Buttermilk panna cotta</span>
+<span style="font-size: 15px">$10</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Sorghum, toasted pecans</span>
+</div>
+
+</div>
+</section>
+
+<section id="brunch" style="padding: 56px 0; display: flex; flex-direction: column; gap: 36px; border-bottom: 1px solid #ddd0c2">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<h2 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.2; letter-spacing: 0.22em; text-transform: uppercase; color: #903d17">Weekend brunch</h2>
+<span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #903d17"></span>
+<p style="margin: 0; font-size: 14px; color: #6b5d52">Saturday &amp; Sunday, 10 am – 2 pm</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px 56px">
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Biscuits &amp; gravy</span>
+<span style="font-size: 15px">$14</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Buttermilk biscuits, sausage gravy</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Hearth eggs</span>
+<span style="font-size: 15px">$15</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Roasted tomatoes, greens, rye toast</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Smoked trout benedict</span>
+<span style="font-size: 15px">$18</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Poached eggs, dill hollandaise</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Sorghum French toast</span>
+<span style="font-size: 15px">$14</span>
+</div>
+<span style="font-size: 14px; line-height: 1.55; color: #6b5d52">Whipped butter, orchard fruit</span>
+</div>
+
+</div>
+</section>
+
+<p style="margin: 32px 0 0; text-align: center; font-size: 13px; line-height: 1.6; color: #6b5d52">Please tell your server about any allergies. Menu and prices change with the season.</p>
+</div>
+
+
+
+<section id="reserve" style="background: #903d17; color: #f3ece4">
+<div style="max-width: 1280px; margin: 0 auto; padding: 88px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: 56px; line-height: 1; letter-spacing: -0.02em">Reserve a table</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #f0d9c8">Dinner Tuesday – Sunday, 5 – 10 pm · Brunch Saturday &amp; Sunday, 10 am – 2 pm<br>3433 Morganford Rd, Tower Grove South</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#reserve" style="text-decoration: none; background: #f3ece4; color: #2a1d17; padding: 16px 28px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Book now</a>
+<a href="index.html#visit" style="text-decoration: none; border: 1px solid #f3ece4; color: #f3ece4; padding: 15px 28px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Hours &amp; directions</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #f3ece4; color: #2a1d17; overflow: hidden">
+<div style="max-width: 1280px; margin: 0 auto; padding: 80px 40px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 48px">
+<div style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 48px; font-size: 14px; line-height: 2">
+<div style="display: flex; flex-direction: column"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #6b5d52">Visit</span><span>3433 Morganford Rd, St. Louis</span><a href="tel:+13145550142" style="color: inherit; text-decoration: none">(314) 555-0142</a></div>
+<div style="display: flex; flex-direction: column"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #6b5d52">Explore</span><a href="index.html" style="color: #2a1d17">Home</a><a href="index.html#story" style="color: #2a1d17">About</a></div>
+<div style="display: flex; flex-direction: column"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #6b5d52">Follow</span><a href="#reserve" style="color: #2a1d17">Instagram</a></div>
+</div>
+</div>
+<p aria-hidden="true" style="margin: 0; text-align: center; font-family: &#x27;Marcellus&#x27;, Georgia, serif; font-weight: 400; font-size: clamp(72px, 16vw, 235px); line-height: 0.8; letter-spacing: -0.02em; white-space: nowrap; padding-top: 16px; transform: translateY(16%); color: #903d17">Terra STL</p><div style="max-width: 1280px; margin: 0 auto; padding: 64px 40px 0; display: flex; justify-content: space-between; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #6b5d52">
+<span>St. Louis</span><span>© Terra STL</span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
